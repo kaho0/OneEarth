@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+httpx
+python-dotenv
+faiss-cpu
+google-generativeai
+numpy
+markdown
+cohere
+gunicorn
